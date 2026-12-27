@@ -1,133 +1,133 @@
 {
-  "version": "2026-12-25",
-  "generated": "2026-12-25T03:19:06.480968+00:00",
+  "version": "2026-12-27",
+  "generated": "2026-12-27T03:19:00.456960+00:00",
   "endpoints": 25,
   "total_records": 449058,
   "total_size_kb": 135.76,
   "files": {
     "adresse.json.gz": {
       "count": 684,
-      "checksum": "sha256:4cd770e045a9d38a672bdfb4914272a323741f8c413a0ba3d92d5461318793db",
+      "checksum": "sha256:ef3843248b9f8c24b20c6d89d7e2c770edc60177b105c5773d67d7e690921aee",
       "size_kb": 0.47
     },
     "auflagen.json.gz": {
       "count": 132806,
-      "checksum": "sha256:bfc148dd8f8e902224c17732ab35dfc4f79d52b145723a57572cad3e4b29e4c2",
+      "checksum": "sha256:421c10435775eb6673471dc90b6cdc7f1ce6fda3fca5227abd4f2a2a3d08e855",
       "size_kb": 37.07
     },
     "awg.json.gz": {
       "count": 31205,
-      "checksum": "sha256:ba1bc363bdbdd4be06e7f1b34d7d80b77dc6e15301106cfd69b82b7b29d2de3f",
+      "checksum": "sha256:ffabc288a8be918b92cbffa41aeb1ef7ce674edd6cf5ca8032f5333cadaf3110",
       "size_kb": 18.58
     },
     "awg_aufwand.json.gz": {
       "count": 40037,
-      "checksum": "sha256:4470ca1c8613edb6dccc852bc21c5104b5c27183291a719505f5ec2e57b26033",
+      "checksum": "sha256:ce74748f1a68301538e6b74059b0596dddf496ddeda007850d1a19fd320f4fd8",
       "size_kb": 16.57
     },
     "awg_kultur.json.gz": {
       "count": 42975,
-      "checksum": "sha256:07e916489cf4c6b7c6933ecd4e978411d92655eee25a4ccdb82abff98ee0345c",
+      "checksum": "sha256:55fe07491d435f515edf970cf10f6463ec062cc00e6c0faefdafc8dd1fd09478",
       "size_kb": 10.5
     },
     "awg_schadorg.json.gz": {
       "count": 47623,
-      "checksum": "sha256:2daf4a44a56ab6462db4464656aa6515a7990b538fc6f07d616ce9bcff09dd7f",
+      "checksum": "sha256:18b0c44f20262b93e30b0efb9844bcf9fb58589655dfe22f33690dcab9c32c76",
       "size_kb": 8.08
     },
     "awg_wartezeit.json.gz": {
       "count": 41938,
-      "checksum": "sha256:16c1776e5dcb41acb886ded789772a402cfcf07ede14b53e27ac6cb048fe6da2",
+      "checksum": "sha256:ee5845d9c674cbf4e6504f402e198cefd0d544d0d291fdc4c55fa124913012f3",
       "size_kb": 14.72
     },
     "awg_zulassung.json.gz": {
       "count": 31205,
-      "checksum": "sha256:f32141f74e6b466ecd11f55f5b5bcc3f65cf846a12701d860c1c7169dce032dd",
+      "checksum": "sha256:267ba1d339c12ecd2d4e481f93d37551c742cc50c7a4774b0c22bd2bdf670334",
       "size_kb": 9.41
     },
     "ghs_gefahrenhinweise.json.gz": {
       "count": 9319,
-      "checksum": "sha256:103ba201a0e2d7894c7f5ba613207bb5a491c9486ce4b3b54bc1970ce2a45c03",
+      "checksum": "sha256:7057592e8673b7462f9d284fd442c41b18b31715a63c2b3719582d33d2d4e39e",
       "size_kb": 1.38
     },
     "ghs_gefahrensymbole.json.gz": {
       "count": 3589,
-      "checksum": "sha256:192d1421f5315a77fdff0a5b53a63f094dddfd3a7b00f5c0b81a6919cc41bc0b",
+      "checksum": "sha256:01c523bd662e2ee1fbc68b545c13f919d9ceedbe4220c6e48c1766647cd63bc9",
       "size_kb": 0.65
     },
     "ghs_sicherheitshinweise.json.gz": {
       "count": 13277,
-      "checksum": "sha256:ebd430153db99ef65ad26afd94c83c218f7f8ab2a217e391bdde71e19e5ce00a",
+      "checksum": "sha256:24ac49c9ee10a31a6bce66bbb62929afe38be47386c1459ffaba22ffc709ae04",
       "size_kb": 0.97
     },
     "hinweis.json.gz": {
       "count": 5091,
-      "checksum": "sha256:c7cd468f73387b543c46bbc93de14821f479915ec1fe3425977563645de59b21",
+      "checksum": "sha256:190cb221ff70216990d7f2452367ccc78577b46dfbaaa27b80ec60ca65f0733c",
       "size_kb": 0.93
     },
     "kode.json.gz": {
       "count": 31009,
-      "checksum": "sha256:a1cb68cfd3bad03d15b4ecdf2a45cde5ae40287a191078b9a8751735ae55e550",
+      "checksum": "sha256:e5508739fbc43a195487582dad28624a3a7701bfee76424d596c932d7bf75f1c",
       "size_kb": 8.11
     },
     "kodeliste.json.gz": {
       "count": 62,
-      "checksum": "sha256:b521af5ec92fdc6feeee2d277c41535ea274b9cca46e341e6267353654cff3fa",
+      "checksum": "sha256:9b23e9bade7953bffc21bfa820efe2eb6593df8c9b1dbb0fbcd9ae789dd8bc26",
       "size_kb": 0.1
     },
     "kultur_gruppe.json.gz": {
       "count": 993,
-      "checksum": "sha256:1447523230df5387ada6d0a2e32997cf435f2dc0ceb03e3a86e6de3ff5e318ad",
+      "checksum": "sha256:7a3a28bca7d4579e86e26f6b3446056c4e618b9b1370d3490ed4d3ecb49a483c",
       "size_kb": 0.36
     },
     "mittel.json.gz": {
       "count": 2201,
-      "checksum": "sha256:0d5bb962838cff5c195826d66e49f072b6b7eef965cc30631982e3238ba6f2e4",
+      "checksum": "sha256:93e69a873e72d6f00f2d86453775c892b0519b0e6386e4311364ac092c8796c0",
       "size_kb": 1.54
     },
     "mittel_abgelaufen.json.gz": {
       "count": 3406,
-      "checksum": "sha256:e6c771df2f9cc24bb2558a9f7928467bf162d918db6d64aa643ea362deeefeb8",
+      "checksum": "sha256:58630cdfcd6c8ea14cca68927fa2dab56139c9e5e4936d18987bb3e6b9a03f31",
       "size_kb": 2.27
     },
     "mittel_gefahren_symbol.json.gz": {
       "count": 696,
-      "checksum": "sha256:b82a1f9663d7b0e2d0ccdc4bb23db753b0ae4ce4534e96955f0eb036bbc1d922",
+      "checksum": "sha256:8da4170d051bfea7f9c31cf9b1c70845c2e25041c57ac61b25abda9ac160cb61",
       "size_kb": 0.22
     },
     "mittel_vertrieb.json.gz": {
       "count": 1797,
-      "checksum": "sha256:177d7e49405bf2eef9a94f4e9c00e27def351ba28e3e34e7db2065601dbe31a4",
+      "checksum": "sha256:ea04edafecbf5d603feb08e2abb7185b43137f94f96d50519453a097fb9b3ec5",
       "size_kb": 0.37
     },
     "schadorg_gruppe.json.gz": {
       "count": 1806,
-      "checksum": "sha256:7a302e51b6630570c92a59d110dbade1e6eaa7ba4e8a30c4b7137572342a6a4d",
+      "checksum": "sha256:5f428925a6bec6eb9b318024718f6c2cc2e4d044683991f57a9d3fed2ad5b2e8",
       "size_kb": 0.61
     },
     "staerkung.json.gz": {
       "count": 371,
-      "checksum": "sha256:ad42e14f90df12cee34317a9a7a95f924bb99a6841251be532f9f57d44b9a287",
+      "checksum": "sha256:cede20297b08e0789426d9d34d4968b4773e69011a3db790e81d0717aa50beff",
       "size_kb": 0.28
     },
     "stand.json.gz": {
       "count": 1,
-      "checksum": "sha256:a41bc430e90a3a2e7fb68c5f57de6f4c3c04b1f7189ca90cd3ced5025fd91d07",
+      "checksum": "sha256:cce2e794ecbb1170f27f37939c34f3b8f9cae6a3ae3c99ebb35c1bc1e9efa3e2",
       "size_kb": 0.07
     },
     "wirkstoff.json.gz": {
       "count": 482,
-      "checksum": "sha256:8ed351d2dac8e2bf9f85c3c258d5b5c8369dda5cc3f6af14ac7b9f47dffe34bf",
+      "checksum": "sha256:0cda2b0d4b5d3e3ab6e06cb922460e0ef309e0aa611968cba9bbf7d3b20871e5",
       "size_kb": 0.27
     },
     "wirkstoff_gehalt.json.gz": {
       "count": 5890,
-      "checksum": "sha256:d8e34805842d93026545d2059b657c8fcbc27c82a2e43871d2c55c5265be6c57",
+      "checksum": "sha256:246df60c3a6027cd2f22c86dd3cc2195fc970bce2c12b72ac554294063b1ff73",
       "size_kb": 1.85
     },
     "zusatzstoff.json.gz": {
       "count": 595,
-      "checksum": "sha256:0afb13f842732849868e59e550d8d0275ec17c7144edfbc4e5a149cc49eec672",
+      "checksum": "sha256:8040b33a4e9960d0205b5ed34ae7b74e19e982d0d28cb43bd8d88a2e2dcd95ab",
       "size_kb": 0.38
     }
   }
